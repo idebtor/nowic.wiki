@@ -7,9 +7,10 @@ GitHub Descktop은 Git의 일부 중요한 기능만을 발췌하여 쉽게 사�
 1. Go to the ~/nowic folder.
 1. Open a console and run the following two commands.
 
-`git fetch --all`
-`git reset --hard origin/master`
-
+```
+git fetch --all
+git reset --hard origin/master
+```
 __Explanation:__ `git fetch` downloads the latest from remote without trying to merge or rebase anything. Then the `git reset` resets the master branch to what you just fetched. The `--hard` option changes all the files in your working tree to match the files in origin/master
 
 __Causion:__ If you have any local changes, they will be lost. With or without --hard option, any local commits that haven't been pushed will be lost.
