@@ -6,7 +6,12 @@ Nowic Wiki에 오신 여러분을 환영합니다.
 
 분야를 크게 세 부분으로 나누어 보았습니다. 
 1. C++ for C Coders
-2. Git
-3. Atom
-4. Data Structures(DS)
+2. Data Structures(DS)
+3. Tools
+*    - Atom
+*    - Visual Studio
+*    - PowerShell
+*    - Git and GitHub Desktop
+
+또한 여기 올라온 정보들 중에서 오류가 있거나, 더 낫게 수정할 수 있으면 언제든지 누구나 수정할 수 있습니다. 그야말로 완전히 개방하는 Wiki로 운영하면 좋겠습니다. 
 
