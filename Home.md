@@ -5,13 +5,15 @@ Nowic Wiki에 오신 여러분을 환영합니다.
 이곳은 우리가 C++와 DS를 가르치거나 배우면서 경험한 것들을 서로 나누기 위한 공간입니다.  강의/수업에서 어려웠던 부분이나, 새롭게 배운 부분이나, 좀 더 잘 정리하여 서로 돕고 또한 계속해서 공부할 우리 다른 학우들에게도 도움을 주기 위하여 함께 만들어가는 Wiki입니다. Piazza에서도 질의 응답을 하겠지만, 그 중에 좋은 질문이나 좋은 정보들을 이곳에 정리해 두면 좋겠습니다. 우리 학우들이 많이 참여하길 바랍니다. 여기서 사용하는 언어는 영어도 좋고 한국어도 좋습니다. 
 
 분야를 크게 세 부분으로 나누어 보았습니다. 
+
 1. C++ for C Coders
 2. Data Structures(DS)
 3. Tools
-*    - Atom
-*    - Visual Studio
-*    - PowerShell
-*    - Git and GitHub Desktop
+   - Atom
+   - Visual Studio
+   - MinGW/Msys
+   - PowerShell/bash
+   - Git and GitHub Desktop
 
 또한 여기 올라온 정보들 중에서 오류가 있거나, 더 낫게 수정할 수 있으면 언제든지 누구나 수정할 수 있습니다. 그야말로 완전히 개방하는 Wiki로 운영하면 좋겠습니다. 
 
