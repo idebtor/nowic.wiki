@@ -1,4 +1,4 @@
-# Welcome to Git wiki
+# Welcome to Git
 ---------------------------------------------
 ## 1. local files을 모두 origin/master와 강제로 동기화(Overwrite)하기
 
