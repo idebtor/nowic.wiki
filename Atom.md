@@ -1,5 +1,6 @@
 # Welcome to Atom
 --------------------------
+
 ## 1. Packages highly recommended by C++ Coders
 
 - platformio-io-terminal
@@ -14,3 +15,14 @@
 ## 3. Favorite Themes
 - UI Theme - Atom Dark,
 - Syntax Theme - Oceanic Next
+
+## 4. For multi-screen users
+
+If Atom is displayed off-screen, do the following:
+1. Alt + Tab to choose the atom window
+1. Alt + Space to open the context menu
+1. Press 'm' to select move
+1. Press any arrow key once
+1. Move your mouse (The misplaced window will follow your cursor.)
+
+
