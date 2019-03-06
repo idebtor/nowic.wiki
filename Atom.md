@@ -3,8 +3,11 @@
 
 ## 1. Packages highly recommended by C++ Coders
 
-- platformio-io-terminal
+- platformio-io-terminal 
+
+  On successful installation, you will see a +sign at the bottom-left corner of the editor. Click + sign to open a console.
 - autosave
+  It automatically saves files when the editors loses focus, are destroyed, or when the window is closed. Believe or not, it is disabled by default. __You must check `enabled`__ in config setting or from the Autosave section of the Settings view.
 
 ## 2. Packages recommended by C++ Coders
 
