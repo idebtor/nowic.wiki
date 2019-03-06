@@ -18,11 +18,11 @@ __Explanation:__ `git fetch` downloads the latest from remote without trying to 
 __Causion:__ If you have any local changes, they will be lost. With or without --hard option, any local commits that haven't been pushed will be lost.
 
 
-## 2. local files중에서 master/origin에 없는 파일들을 삭제하기 
+## 2. master/origin에 없는 local files/folders를 모두 삭제하기 
 - Go to the ~/nowic folder.
 - Open a console and run the following command.
 ```
-      git clean -f
+      git clean -f -d 
 ```
 __Explanation:__ To delete all untracked files.
 
