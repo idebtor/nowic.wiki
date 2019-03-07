@@ -1,4 +1,4 @@
-# Welcome to GitWikies
+# Welcome to GitWikis
 ---------------------------------------------
 ### 1. local repository files을 모두 origin/master와 강제로 동기화(Overwrite)하기
 
