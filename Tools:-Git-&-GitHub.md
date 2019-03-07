@@ -1,4 +1,4 @@
-# Welcome to Git
+# Welcome to GitWikies
 ---------------------------------------------
 ### 1. local repository files을 모두 origin/master와 강제로 동기화(Overwrite)하기
 
@@ -29,7 +29,7 @@ __Explanation:__ To delete all untracked files.
 ## 3. local repository를 다른 folder로 바꾸기
 Simply move (if you use GitHub desktop) the whole repository folder contents (including the hidden .git folder). This will move the entire folder to the new location and will not affect the remote repository on GitHub. (If you use a git user, you may use `copy` instead of `move` command for your safety.)
 
-__For GitHub Desktop users:__ After moving , however, let GitHub Desktop know where your new repository location is. 
+__For GitHub Desktop users:__ After moving, however, let GitHub Desktop know where your new repository location is. 
 
 __Explanation:__ There is no absolute path in the .git structure and nothing preventing it to be moved so you have nothing to do after the move. All the links to GitHub (see in .git/config) will work as before. 
 
