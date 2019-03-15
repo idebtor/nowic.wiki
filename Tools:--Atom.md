@@ -30,7 +30,7 @@ If Atom is displayed off-screen, do the following:
 1. Move your mouse (The misplaced window will follow your cursor.)
 
 
-## 5. 단축키 설정 (Shortcuts setting)
+## 5. Shortcuts setting (단축키 설정)
 
 File > Settings 에 들어가면 Settings 창이 뜬다.
 창 왼쪽에 Core, Editor 등의 항목 등이 있고 그 아래에 Keybindings가 있다.
